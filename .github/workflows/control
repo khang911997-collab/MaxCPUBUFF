@@ -1,0 +1,9 @@
+Package: com.custom.coolerboostpro
+Name: CoolerBoost Pro
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Description: Ep xung giu hieu nang, toi uu cam ung, khoa do sang va tuy chon tung ung dung cho iOS 18.
+Maintainer: CustomDev
+Author: CustomDev
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
